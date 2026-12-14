@@ -1,0 +1,22 @@
+revision: df880a91b3f71d3a3d4165ba9e782e75723fd153
+total: 28
+root_landmarks:
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .cpp
+    count: 4
+    kind: C++
+  - extension: .sh
+    count: 4
+    kind: shell
+  - extension: .c
+    count: 3
+    kind: C
+  - extension: .yml
+    count: 1
+    kind: YAML
+  - extension: .md
+    count: 1
+    kind: Markdown
+reproduce: git ls-tree -r --name-only <revision>
