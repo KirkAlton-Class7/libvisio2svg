@@ -36,3 +36,6 @@ vsd2svg-conv
 out
 tests/deps_build/
 tests/usr/
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
